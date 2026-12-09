@@ -13,6 +13,8 @@ Gujarati React + Node app for editing this class’s 2026–27 result workbook d
 
 For a production build, run `npm run build`, then `npm start` and open `http://127.0.0.1:3001`.
 
+For GitHub/Vercel deployment with MongoDB Atlas, follow [VERCEL.md](VERCEL.md). Commit the `api` and `server` folders together with the frontend; a static-only deployment cannot serve `/api/state`.
+
 ## Data and backups
 
 - The app starts with the school details, 53 students, entered term marks, and Patrak B scores from the supplied workbook.
