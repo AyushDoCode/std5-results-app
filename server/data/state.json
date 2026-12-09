@@ -1,0 +1,8456 @@
+{
+  "school": {
+    "schoolName": "શ્રી છોટુભાઈ પુરાણી પ્રાથમિક શાળા ક્રમાંક-૧૫૭",
+    "diseCode": "224221528401",
+    "grade": "5",
+    "section": "A",
+    "registerCount": 53,
+    "village": "બમરોલી",
+    "taluka": "સુરત સિટી",
+    "district": "ન.પ્રા.શિ.સ.સુરત",
+    "payCenterName": "શાળા નંબર -૨૯૭",
+    "crc": "સી.આર.સી -૩૪",
+    "academicYear": "2026 - '27",
+    "teacherName": "નિલેશકુમાર કે. પટેલ",
+    "annualResultDate": "2026-11-28",
+    "workingDays": 235
+  },
+  "students": [
+    {
+      "id": "student-3022",
+      "rollNumber": 1,
+      "name": "ગણાવા કાર્તિક કૈલાશભાઈ",
+      "grNumber": "3022",
+      "birthDate": "2017-01-12",
+      "gender": "કુમાર",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 103,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3060",
+      "rollNumber": 2,
+      "name": "રાઠોડ મલય કમલેશભાઈ",
+      "grNumber": "3060",
+      "birthDate": "2016-07-24",
+      "gender": "કુમાર",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 100,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3170",
+      "rollNumber": 3,
+      "name": " મીનામા યુવરાજભાઈ અજીતભાઈ",
+      "grNumber": "3170",
+      "birthDate": "2016-07-17",
+      "gender": "કુમાર",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 105,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3047",
+      "rollNumber": 4,
+      "name": "રાઠોડ વરુણ મુકેશભાઈ",
+      "grNumber": "3047",
+      "birthDate": "2016-02-02",
+      "gender": "કુમાર",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 88,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3443",
+      "rollNumber": 5,
+      "name": "સંજયભાઈ સુરેશભાઈ ચારેલ",
+      "grNumber": "3443",
+      "birthDate": "2017-05-10",
+      "gender": "કુમાર",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 96,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3364",
+      "rollNumber": 6,
+      "name": "સોલંકી કૃણાલ ધર્મેશ",
+      "grNumber": "3364",
+      "birthDate": "2016-04-11",
+      "gender": "કુમાર",
+      "caste": "અ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 107,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3032",
+      "rollNumber": 7,
+      "name": "શર્મા  મુન્નાકુમાર સતેન્દ્ર",
+      "grNumber": "3032",
+      "birthDate": "2016-04-19",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 97,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3056",
+      "rollNumber": 8,
+      "name": "મારવાડી તુષારકુમાર નટવરભાઈ",
+      "grNumber": "3056",
+      "birthDate": "2017-06-01",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 98,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3054",
+      "rollNumber": 9,
+      "name": "હરિજન કમલ ઉમેશ",
+      "grNumber": "3054",
+      "birthDate": "2016-07-05",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 99,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3082",
+      "rollNumber": 10,
+      "name": " મહતો રવિકુમાર અનિલ",
+      "grNumber": "3082",
+      "birthDate": "2017-02-19",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 79,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3036",
+      "rollNumber": 11,
+      "name": "શર્મા શિવા રાજકુમાર",
+      "grNumber": "3036",
+      "birthDate": "2016-03-07",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 103,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3281",
+      "rollNumber": 12,
+      "name": "કુશવાહા આર્યન જીતેન્દ્ર",
+      "grNumber": "3281",
+      "birthDate": "2015-10-08",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 108,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3416",
+      "rollNumber": 13,
+      "name": "પટેલ ભવ્ય લાલજીભાઈ",
+      "grNumber": "3416",
+      "birthDate": "2015-10-21",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 109,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3459",
+      "rollNumber": 14,
+      "name": "વિશ્વકર્મા આર્યન સોનુ",
+      "grNumber": "3459",
+      "birthDate": "2016-02-01",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 106,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3439",
+      "rollNumber": 15,
+      "name": "ઠાકોર આર્યન વિષ્ણુભાઈ",
+      "grNumber": "3439",
+      "birthDate": "2015-07-09",
+      "gender": "કુમાર",
+      "caste": "બક્ષીપંચ",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 95,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3436",
+      "rollNumber": 16,
+      "name": "ઠાકોર નિલકુમાર નવઘણભાઈ",
+      "grNumber": "3436",
+      "birthDate": "2014-08-07",
+      "gender": "કુમાર",
+      "caste": "બક્ષીપંચ",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 98,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3440",
+      "rollNumber": 17,
+      "name": "મંડલ કાર્તિક મનોજ",
+      "grNumber": "3440",
+      "birthDate": "2014-09-19",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 103,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3470",
+      "rollNumber": 18,
+      "name": "નિતિશકુમાર રાજકુમાર રાણા",
+      "grNumber": "3470",
+      "birthDate": "2015-07-27",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 99,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3471",
+      "rollNumber": 19,
+      "name": "અનિરુદ્ધ ગોપાલ બામને",
+      "grNumber": "3471",
+      "birthDate": "2015-09-26",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 102,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3473",
+      "rollNumber": 20,
+      "name": "હેનિલ જીગ્નેશકુમાર પટેલ",
+      "grNumber": "3473",
+      "birthDate": "2015-09-09",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 108,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3496",
+      "rollNumber": 21,
+      "name": "આશિક મનીષ મંડલ",
+      "grNumber": "3496",
+      "birthDate": "2016-04-27",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 83,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3552",
+      "rollNumber": 22,
+      "name": "ઈશાન સરતાનભાઈ રાવળ",
+      "grNumber": "3552",
+      "birthDate": "2015-09-10",
+      "gender": "કુમાર",
+      "caste": "બક્ષીપંચ",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 91,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3554",
+      "rollNumber": 23,
+      "name": "સૂર્યા ધરમરાજ સિંહ",
+      "grNumber": "3554",
+      "birthDate": "2016-08-29",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 101,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3602",
+      "rollNumber": 24,
+      "name": "મોહિતકુમાર અર્જુન પ્રજાપતિ",
+      "grNumber": "3602",
+      "birthDate": "2015-07-09",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 91,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3644",
+      "rollNumber": 25,
+      "name": "અંકિત સુનિલકુમાર મિશ્રા",
+      "grNumber": "3644",
+      "birthDate": "2014-07-26",
+      "gender": "કુમાર",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 74,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3098",
+      "rollNumber": 26,
+      "name": "રાઠોડ પ્રિયંકા રમેશભાઈ",
+      "grNumber": "3098",
+      "birthDate": "2016-04-19",
+      "gender": "કન્યા",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 102,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3059",
+      "rollNumber": 27,
+      "name": "રાઠોડ કવ્યા લાલુ",
+      "grNumber": "3059",
+      "birthDate": "2016-09-23",
+      "gender": "કન્યા",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 85,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3044",
+      "rollNumber": 28,
+      "name": "ભૂરિયા સારા મહેશ",
+      "grNumber": "3044",
+      "birthDate": "2016-09-02",
+      "gender": "કન્યા",
+      "caste": "અ.જ.જા.",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 94,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3349",
+      "rollNumber": 29,
+      "name": "ઠાકોર આર્વી પ્રકાશજી",
+      "grNumber": "3349",
+      "birthDate": "2016-06-03",
+      "gender": "કન્યા",
+      "caste": "બક્ષીપંચ",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 108,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3024",
+      "rollNumber": 30,
+      "name": "કેસરવાની પ્રિયલ રાજેન્દ્કુમાર",
+      "grNumber": "3024",
+      "birthDate": "2017-04-02",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 107,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3026",
+      "rollNumber": 31,
+      "name": "કેવટ સાક્ષી હરિલાલ",
+      "grNumber": "3026",
+      "birthDate": "2016-05-24",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 83,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3041",
+      "rollNumber": 32,
+      "name": "યાદવ પ્રિયંકા બંસીધર",
+      "grNumber": "3041",
+      "birthDate": "2017-02-16",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 105,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3058",
+      "rollNumber": 33,
+      "name": "મંડલ કુમારી શિવાન્યા પ્રભુ",
+      "grNumber": "3058",
+      "birthDate": "2015-10-21",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 95,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3144",
+      "rollNumber": 34,
+      "name": "પાલ આંશિકા કૃષ્ણચન્દ્ર",
+      "grNumber": "3144",
+      "birthDate": "2016-01-04",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 109,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3169",
+      "rollNumber": 35,
+      "name": "ખુશ્બુ કૈલાશપુરી",
+      "grNumber": "3169",
+      "birthDate": "2015-10-09",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 73,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3187",
+      "rollNumber": 36,
+      "name": "રાજભર નેહા રવિકુમાર",
+      "grNumber": "3187",
+      "birthDate": "2015-03-03",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 82,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3163",
+      "rollNumber": 37,
+      "name": "વિશ્વકર્મા મની રાજા",
+      "grNumber": "3163",
+      "birthDate": "2016-05-30",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 100,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3072",
+      "rollNumber": 38,
+      "name": "નિષાદ સોનમ રામલખન",
+      "grNumber": "3072",
+      "birthDate": "2016-10-12",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 102,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3369",
+      "rollNumber": 39,
+      "name": "પટેલ હેલી તુષાલકુમાર",
+      "grNumber": "3369",
+      "birthDate": "2016-08-29",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 104,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3302",
+      "rollNumber": 40,
+      "name": "નિષાદ કપુરી રામકિશન",
+      "grNumber": "3302",
+      "birthDate": "2016-04-27",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 95,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3456",
+      "rollNumber": 41,
+      "name": "યાદવ સ્વીટી અનિલ",
+      "grNumber": "3456",
+      "birthDate": "2015-11-23",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 102,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3467",
+      "rollNumber": 42,
+      "name": "આનંદી રાજુ  ગિરિ",
+      "grNumber": "3467",
+      "birthDate": "2016-02-11",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 103,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3523",
+      "rollNumber": 43,
+      "name": "શિવન્યા રાહુલ મિશ્રા",
+      "grNumber": "3523",
+      "birthDate": "2016-10-13",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 87,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3479",
+      "rollNumber": 44,
+      "name": "આરાધ્યા વિનોદ ગુપ્તા",
+      "grNumber": "3479",
+      "birthDate": "2016-04-08",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 83,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3482",
+      "rollNumber": 45,
+      "name": "પિન્કીકુમારી ક્રિષ્નકુમાર યાદવ",
+      "grNumber": "3482",
+      "birthDate": "2015-09-29",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 86,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3488",
+      "rollNumber": 46,
+      "name": "આયુષી રાજવીર યાદવ",
+      "grNumber": "3488",
+      "birthDate": "2015-09-01",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 80,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3495",
+      "rollNumber": 47,
+      "name": "મુસ્કાન પ્રમોદકુમાર ગુપ્તા",
+      "grNumber": "3495",
+      "birthDate": "2015-10-09",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 89,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3497",
+      "rollNumber": 48,
+      "name": "રિયા તેજરાજ કુશવાહા",
+      "grNumber": "3497",
+      "birthDate": "2015-12-28",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 107,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3544",
+      "rollNumber": 49,
+      "name": "હીર વિપુલભાઈ પ્રજાપતિ",
+      "grNumber": "3544",
+      "birthDate": "2016-06-07",
+      "gender": "કન્યા",
+      "caste": "બક્ષીપંચ",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 99,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3568",
+      "rollNumber": 50,
+      "name": "સોનાક્ષી વિકાસ ચૌરસિયા",
+      "grNumber": "3568",
+      "birthDate": "2016-02-25",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 100,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3617",
+      "rollNumber": 51,
+      "name": "પ્રાચી રામચંદ્ર નાઈ",
+      "grNumber": "3617",
+      "birthDate": "2016-02-26",
+      "gender": "કન્યા",
+      "caste": "બક્ષીપંચ",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 79,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3639",
+      "rollNumber": 52,
+      "name": "કાવ્યા ઇન્દ્રજીત કોટિયાર",
+      "grNumber": "3639",
+      "birthDate": "2017-01-10",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 75,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    },
+    {
+      "id": "student-3696",
+      "rollNumber": 53,
+      "name": "સંજના પ્રિન્સ મંડલ",
+      "grNumber": "3696",
+      "birthDate": "2016-04-28",
+      "gender": "કન્યા",
+      "caste": "અન્ય",
+      "motherName": "",
+      "aadhaarDaisNumber": "",
+      "address": "",
+      "attendanceDays": 65,
+      "aadhaarNumber": "",
+      "penNumber": "",
+      "isDisabled": null,
+      "isRemoved": null
+    }
+  ],
+  "marks": {
+    "student-3022": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 19,
+          "exam": 14,
+          "selfStudy": 14
+        },
+        "math": {
+          "quarterly": 22,
+          "exam": 22,
+          "selfStudy": 15
+        },
+        "environment": {
+          "quarterly": 28,
+          "exam": 12,
+          "selfStudy": 15
+        },
+        "english": {
+          "quarterly": 17,
+          "exam": 8,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 31,
+          "exam": 28,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3060": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 7,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 17,
+          "exam": 14,
+          "selfStudy": 13
+        },
+        "environment": {
+          "quarterly": 7,
+          "exam": 12,
+          "selfStudy": 13
+        },
+        "english": {
+          "quarterly": 1,
+          "exam": 14,
+          "selfStudy": 12
+        },
+        "hindi": {
+          "quarterly": 8,
+          "exam": 14,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3170": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 15,
+          "exam": 21,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 23,
+          "exam": 25,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 29,
+          "exam": 24,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 22,
+          "exam": 16,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 27,
+          "exam": 21,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3047": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 8,
+          "exam": 5,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 4,
+          "exam": 10,
+          "selfStudy": 12
+        },
+        "environment": {
+          "quarterly": 7,
+          "exam": 7,
+          "selfStudy": 13
+        },
+        "english": {
+          "quarterly": 9,
+          "exam": 4,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 12,
+          "exam": 15,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3443": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 12,
+          "exam": 14,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 12,
+          "exam": 11,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 12,
+          "exam": 9,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 13,
+          "exam": 8,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 13,
+          "exam": 13,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3364": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 19,
+          "exam": 24,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 22,
+          "exam": 22,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 26,
+          "exam": 30,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 32,
+          "exam": 15,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 26,
+          "exam": 23,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3032": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 13,
+          "exam": 25,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 29,
+          "exam": 26,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 17,
+          "exam": 34,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 31,
+          "exam": 15,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 14,
+          "exam": 20,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3056": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 8,
+          "exam": 6,
+          "selfStudy": 10
+        },
+        "math": {
+          "quarterly": 6,
+          "exam": 9,
+          "selfStudy": 10
+        },
+        "environment": {
+          "quarterly": 19,
+          "exam": 6,
+          "selfStudy": 12
+        },
+        "english": {
+          "quarterly": 7,
+          "exam": 6,
+          "selfStudy": 10
+        },
+        "hindi": {
+          "quarterly": 13,
+          "exam": 12,
+          "selfStudy": 12
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3054": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 8,
+          "exam": 18,
+          "selfStudy": 13
+        },
+        "math": {
+          "quarterly": 4,
+          "exam": 22,
+          "selfStudy": 13
+        },
+        "environment": {
+          "quarterly": 17,
+          "exam": 22,
+          "selfStudy": 14
+        },
+        "english": {
+          "quarterly": 20,
+          "exam": 14,
+          "selfStudy": 12
+        },
+        "hindi": {
+          "quarterly": 16,
+          "exam": 13,
+          "selfStudy": 13
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3082": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 13,
+          "exam": 20,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 20,
+          "exam": "AB",
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 22,
+          "exam": "AB",
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 16,
+          "exam": "AB",
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 31,
+          "exam": "AB",
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3036": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 14,
+          "exam": 23,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 27,
+          "exam": 22,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 24,
+          "exam": 18,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 12,
+          "exam": 16,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 21,
+          "exam": 30,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3281": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 28,
+          "exam": 33,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 32,
+          "exam": 34,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 24,
+          "exam": 21,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 18,
+          "exam": 14,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 29,
+          "exam": 31,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3416": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 40,
+          "exam": 39,
+          "selfStudy": 20
+        },
+        "math": {
+          "quarterly": 40,
+          "exam": 39,
+          "selfStudy": 20
+        },
+        "environment": {
+          "quarterly": 40,
+          "exam": 37,
+          "selfStudy": 20
+        },
+        "english": {
+          "quarterly": 40,
+          "exam": 40,
+          "selfStudy": 20
+        },
+        "hindi": {
+          "quarterly": 39,
+          "exam": 37,
+          "selfStudy": 20
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3459": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 20,
+          "exam": 18,
+          "selfStudy": 13
+        },
+        "math": {
+          "quarterly": 26,
+          "exam": 19,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 23,
+          "exam": 17,
+          "selfStudy": 14
+        },
+        "english": {
+          "quarterly": 14,
+          "exam": 11,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 26,
+          "exam": 25,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3439": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 24,
+          "exam": 12,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 25,
+          "exam": 32,
+          "selfStudy": 15
+        },
+        "environment": {
+          "quarterly": 31,
+          "exam": 26,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 34,
+          "exam": 15,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 26,
+          "exam": 35,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3436": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 12,
+          "exam": 17,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 26,
+          "exam": 21,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 10,
+          "exam": 14,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 20,
+          "exam": 15,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 22,
+          "exam": 16,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3440": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 5,
+          "exam": 14,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 4,
+          "exam": 13,
+          "selfStudy": 13
+        },
+        "environment": {
+          "quarterly": 18,
+          "exam": 13,
+          "selfStudy": 13
+        },
+        "english": {
+          "quarterly": 7,
+          "exam": 8,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 16,
+          "exam": 17,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3470": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 18,
+          "exam": 8,
+          "selfStudy": 14
+        },
+        "math": {
+          "quarterly": 8,
+          "exam": 14,
+          "selfStudy": 15
+        },
+        "environment": {
+          "quarterly": 27,
+          "exam": 12,
+          "selfStudy": 15
+        },
+        "english": {
+          "quarterly": 15,
+          "exam": 13,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 19,
+          "exam": 14,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3471": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 14,
+          "exam": 16,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 20,
+          "exam": 20,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 19,
+          "exam": 12,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 25,
+          "exam": 16,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 27,
+          "exam": 24,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3473": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 0,
+          "exam": 0,
+          "selfStudy": 10
+        },
+        "math": {
+          "quarterly": 2,
+          "exam": 6,
+          "selfStudy": 10
+        },
+        "environment": {
+          "quarterly": 0,
+          "exam": 0,
+          "selfStudy": 12
+        },
+        "english": {
+          "quarterly": 5,
+          "exam": 4,
+          "selfStudy": 11
+        },
+        "hindi": {
+          "quarterly": 0,
+          "exam": 0,
+          "selfStudy": 12
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3496": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 13,
+          "exam": 8,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 11,
+          "exam": 16,
+          "selfStudy": 13
+        },
+        "environment": {
+          "quarterly": 14,
+          "exam": 16,
+          "selfStudy": 13
+        },
+        "english": {
+          "quarterly": 18,
+          "exam": 15,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 11,
+          "exam": 12,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3552": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 21,
+          "exam": 19,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 23,
+          "exam": 28,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 24,
+          "exam": 19,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 22,
+          "exam": 23,
+          "selfStudy": 17
+        },
+        "hindi": {
+          "quarterly": 13,
+          "exam": 16,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3554": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 5,
+          "exam": 22,
+          "selfStudy": 13
+        },
+        "math": {
+          "quarterly": 8,
+          "exam": 20,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 11,
+          "exam": 9,
+          "selfStudy": 15
+        },
+        "english": {
+          "quarterly": 7,
+          "exam": 19,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 11,
+          "exam": 22,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3602": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 14,
+          "exam": 20,
+          "selfStudy": 14
+        },
+        "math": {
+          "quarterly": 18,
+          "exam": 18,
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 11,
+          "exam": 27,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 14,
+          "exam": 22,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 15,
+          "exam": 11,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3644": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 14,
+          "exam": 25,
+          "selfStudy": 17
+        },
+        "math": {
+          "quarterly": 36,
+          "exam": 30,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 32,
+          "exam": 29,
+          "selfStudy": 18
+        },
+        "english": {
+          "quarterly": 38,
+          "exam": 36,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 35,
+          "exam": 38,
+          "selfStudy": 19
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3098": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 19,
+          "exam": 16,
+          "selfStudy": 17
+        },
+        "math": {
+          "quarterly": 19,
+          "exam": 23,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 27,
+          "exam": 31,
+          "selfStudy": 18
+        },
+        "english": {
+          "quarterly": 24,
+          "exam": 18,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 24,
+          "exam": 27,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3059": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 15,
+          "selfStudy": 13
+        },
+        "math": {
+          "quarterly": 10,
+          "exam": 20,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 13,
+          "exam": 10,
+          "selfStudy": 14
+        },
+        "english": {
+          "quarterly": 21,
+          "exam": 12,
+          "selfStudy": 14
+        },
+        "hindi": {
+          "quarterly": 14,
+          "exam": 11,
+          "selfStudy": 15
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3044": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 11,
+          "exam": 15,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 17,
+          "exam": 26,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 26,
+          "exam": 21,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 14,
+          "exam": 15,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 16,
+          "exam": 25,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3349": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 29,
+          "exam": 19,
+          "selfStudy": 17
+        },
+        "math": {
+          "quarterly": 24,
+          "exam": 24,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 33,
+          "exam": 31,
+          "selfStudy": 18
+        },
+        "english": {
+          "quarterly": 38,
+          "exam": 19,
+          "selfStudy": 17
+        },
+        "hindi": {
+          "quarterly": 29,
+          "exam": 28,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3024": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 15,
+          "exam": 16,
+          "selfStudy": 14
+        },
+        "math": {
+          "quarterly": 24,
+          "exam": 21,
+          "selfStudy": 14
+        },
+        "environment": {
+          "quarterly": 18,
+          "exam": 24,
+          "selfStudy": 15
+        },
+        "english": {
+          "quarterly": 17,
+          "exam": 16,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 16,
+          "exam": 17,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3026": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 11,
+          "exam": 15,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 20,
+          "exam": 20,
+          "selfStudy": 12
+        },
+        "environment": {
+          "quarterly": 13,
+          "exam": 23,
+          "selfStudy": 13
+        },
+        "english": {
+          "quarterly": 17,
+          "exam": 14,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 17,
+          "exam": 10,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3041": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 17,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 26,
+          "exam": 20,
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 25,
+          "exam": 17,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 13,
+          "exam": 15,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 28,
+          "exam": 24,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3058": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 21,
+          "exam": 20,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 19,
+          "exam": 27,
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 29,
+          "exam": 26,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 30,
+          "exam": 19,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 33,
+          "exam": 27,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3144": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 40,
+          "exam": 39,
+          "selfStudy": 20
+        },
+        "math": {
+          "quarterly": 40,
+          "exam": 40,
+          "selfStudy": 20
+        },
+        "environment": {
+          "quarterly": 40,
+          "exam": 36,
+          "selfStudy": 20
+        },
+        "english": {
+          "quarterly": 40,
+          "exam": 40,
+          "selfStudy": 20
+        },
+        "hindi": {
+          "quarterly": 40,
+          "exam": 37,
+          "selfStudy": 20
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3169": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 26,
+          "exam": 23,
+          "selfStudy": 18
+        },
+        "math": {
+          "quarterly": 31,
+          "exam": 28,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 25,
+          "exam": 32,
+          "selfStudy": 19
+        },
+        "english": {
+          "quarterly": 20,
+          "exam": 17,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 35,
+          "exam": 30,
+          "selfStudy": 19
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3187": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 12,
+          "exam": 17,
+          "selfStudy": 14
+        },
+        "math": {
+          "quarterly": 15,
+          "exam": 22,
+          "selfStudy": 15
+        },
+        "environment": {
+          "quarterly": 15,
+          "exam": 19,
+          "selfStudy": 15
+        },
+        "english": {
+          "quarterly": 11,
+          "exam": 14,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 13,
+          "exam": 12,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3163": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 16,
+          "exam": 22,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 24,
+          "exam": 27,
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 25,
+          "exam": 29,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 23,
+          "exam": 17,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 31,
+          "exam": 29,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3072": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 11,
+          "exam": 15,
+          "selfStudy": 13
+        },
+        "math": {
+          "quarterly": 13,
+          "exam": 24,
+          "selfStudy": 13
+        },
+        "environment": {
+          "quarterly": 26,
+          "exam": 24,
+          "selfStudy": 14
+        },
+        "english": {
+          "quarterly": 17,
+          "exam": 13,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 15,
+          "exam": 11,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3369": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 34,
+          "exam": 30,
+          "selfStudy": 18
+        },
+        "math": {
+          "quarterly": 32,
+          "exam": 36,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 30,
+          "exam": 28,
+          "selfStudy": 19
+        },
+        "english": {
+          "quarterly": 30,
+          "exam": 19,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 38,
+          "exam": 31,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3302": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 9,
+          "selfStudy": 11
+        },
+        "math": {
+          "quarterly": 6,
+          "exam": 12,
+          "selfStudy": 11
+        },
+        "environment": {
+          "quarterly": 10,
+          "exam": 10,
+          "selfStudy": 12
+        },
+        "english": {
+          "quarterly": 0,
+          "exam": 8,
+          "selfStudy": 12
+        },
+        "hindi": {
+          "quarterly": 10,
+          "exam": 13,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3456": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 29,
+          "exam": 20,
+          "selfStudy": 18
+        },
+        "math": {
+          "quarterly": 37,
+          "exam": 39,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 30,
+          "exam": 32,
+          "selfStudy": 19
+        },
+        "english": {
+          "quarterly": 36,
+          "exam": 39,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 35,
+          "exam": 30,
+          "selfStudy": 19
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3467": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 20,
+          "exam": 24,
+          "selfStudy": 17
+        },
+        "math": {
+          "quarterly": 36,
+          "exam": 35,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 24,
+          "exam": 35,
+          "selfStudy": 18
+        },
+        "english": {
+          "quarterly": 28,
+          "exam": 26,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 35,
+          "exam": 30,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3523": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 19,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 12,
+          "exam": 18,
+          "selfStudy": 12
+        },
+        "environment": {
+          "quarterly": 15,
+          "exam": 20,
+          "selfStudy": 14
+        },
+        "english": {
+          "quarterly": 9,
+          "exam": 13,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 13,
+          "exam": 16,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3479": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 20,
+          "exam": 23,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 31,
+          "exam": 31,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 22,
+          "exam": 22,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 26,
+          "exam": 23,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 37,
+          "exam": 23,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3482": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 17,
+          "exam": 21,
+          "selfStudy": 17
+        },
+        "math": {
+          "quarterly": 32,
+          "exam": 38,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 18,
+          "exam": 29,
+          "selfStudy": 18
+        },
+        "english": {
+          "quarterly": 27,
+          "exam": 38,
+          "selfStudy": 17
+        },
+        "hindi": {
+          "quarterly": 34,
+          "exam": 34,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3488": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 0,
+          "exam": 20,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 0,
+          "exam": 34,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 0,
+          "exam": 24,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 0,
+          "exam": 35,
+          "selfStudy": 17
+        },
+        "hindi": {
+          "quarterly": 0,
+          "exam": 30,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3495": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 10,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 15,
+          "exam": 21,
+          "selfStudy": 13
+        },
+        "environment": {
+          "quarterly": 10,
+          "exam": 14,
+          "selfStudy": 13
+        },
+        "english": {
+          "quarterly": 13,
+          "exam": 16,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 20,
+          "exam": 18,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3497": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 10,
+          "exam": 12,
+          "selfStudy": 12
+        },
+        "math": {
+          "quarterly": 12,
+          "exam": 17,
+          "selfStudy": 12
+        },
+        "environment": {
+          "quarterly": 24,
+          "exam": 13,
+          "selfStudy": 12
+        },
+        "english": {
+          "quarterly": 11,
+          "exam": 13,
+          "selfStudy": 13
+        },
+        "hindi": {
+          "quarterly": 18,
+          "exam": 15,
+          "selfStudy": 14
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3544": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 17,
+          "exam": 20,
+          "selfStudy": 18
+        },
+        "math": {
+          "quarterly": 31,
+          "exam": 27,
+          "selfStudy": 18
+        },
+        "environment": {
+          "quarterly": 26,
+          "exam": 25,
+          "selfStudy": 19
+        },
+        "english": {
+          "quarterly": 30,
+          "exam": 37,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 19,
+          "exam": 36,
+          "selfStudy": 19
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3568": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 13,
+          "exam": 15,
+          "selfStudy": 17
+        },
+        "math": {
+          "quarterly": 24,
+          "exam": 30,
+          "selfStudy": 17
+        },
+        "environment": {
+          "quarterly": 11,
+          "exam": 27,
+          "selfStudy": 18
+        },
+        "english": {
+          "quarterly": 28,
+          "exam": 16,
+          "selfStudy": 18
+        },
+        "hindi": {
+          "quarterly": 34,
+          "exam": 32,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3617": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 11,
+          "exam": 12,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 20,
+          "exam": 20,
+          "selfStudy": 15
+        },
+        "environment": {
+          "quarterly": 23,
+          "exam": 15,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 8,
+          "exam": 15,
+          "selfStudy": 15
+        },
+        "hindi": {
+          "quarterly": 11,
+          "exam": 17,
+          "selfStudy": 16
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3639": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 22,
+          "exam": 11,
+          "selfStudy": 15
+        },
+        "math": {
+          "quarterly": 17,
+          "exam": 22,
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 13,
+          "exam": 9,
+          "selfStudy": 16
+        },
+        "english": {
+          "quarterly": 13,
+          "exam": 20,
+          "selfStudy": 16
+        },
+        "hindi": {
+          "quarterly": 21,
+          "exam": 20,
+          "selfStudy": 17
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    },
+    "student-3696": {
+      "term1": {
+        "gujarati": {
+          "quarterly": 12,
+          "exam": 17,
+          "selfStudy": 16
+        },
+        "math": {
+          "quarterly": 18,
+          "exam": 21,
+          "selfStudy": 16
+        },
+        "environment": {
+          "quarterly": 25,
+          "exam": 16,
+          "selfStudy": 17
+        },
+        "english": {
+          "quarterly": 17,
+          "exam": 39,
+          "selfStudy": 17
+        },
+        "hindi": {
+          "quarterly": 26,
+          "exam": 34,
+          "selfStudy": 18
+        }
+      },
+      "term2": {
+        "gujarati": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "math": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "environment": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "english": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        },
+        "hindi": {
+          "quarterly": null,
+          "exam": null,
+          "selfStudy": null
+        }
+      }
+    }
+  },
+  "patrakB": {
+    "student-3022": {
+      "term1": [
+        4,
+        5,
+        2,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        3,
+        4,
+        5,
+        2,
+        2,
+        5,
+        4,
+        4,
+        2,
+        3,
+        2,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        2,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        1,
+        4,
+        2,
+        5,
+        5,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3060": {
+      "term1": [
+        4,
+        4,
+        5,
+        3,
+        3,
+        2,
+        5,
+        3,
+        1,
+        4,
+        5,
+        1,
+        0,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        3,
+        5,
+        4,
+        4,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3,
+        4,
+        4,
+        2,
+        3,
+        5,
+        4,
+        4,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3170": {
+      "term1": [
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        4,
+        3,
+        4,
+        5,
+        5,
+        3,
+        2,
+        4,
+        5,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3047": {
+      "term1": [
+        2,
+        3,
+        3,
+        5,
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        4,
+        2,
+        2,
+        5,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        4,
+        2,
+        1,
+        3,
+        2,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3443": {
+      "term1": [
+        4,
+        3,
+        3,
+        1,
+        4,
+        3,
+        3,
+        3,
+        4,
+        5,
+        4,
+        1,
+        4,
+        4,
+        2,
+        4,
+        1,
+        5,
+        3,
+        3,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        5,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3364": {
+      "term1": [
+        3,
+        4,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        2,
+        4,
+        3,
+        5,
+        4,
+        2,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3032": {
+      "term1": [
+        3,
+        5,
+        3,
+        3,
+        5,
+        5,
+        4,
+        5,
+        1,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3056": {
+      "term1": [
+        2,
+        3,
+        3,
+        4,
+        2,
+        1,
+        4,
+        4,
+        5,
+        3,
+        3,
+        2,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        3,
+        3,
+        3,
+        2,
+        4,
+        1,
+        4,
+        5,
+        5,
+        2,
+        3,
+        2,
+        4,
+        2,
+        3,
+        4,
+        2,
+        3,
+        4,
+        2,
+        4,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3054": {
+      "term1": [
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        4,
+        5,
+        4,
+        4,
+        1,
+        4,
+        4,
+        2,
+        4,
+        3,
+        5,
+        2,
+        2,
+        4,
+        3,
+        4,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3082": {
+      "term1": [
+        1,
+        2,
+        4,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        5,
+        1,
+        1,
+        4,
+        3,
+        2,
+        3,
+        5,
+        1,
+        2,
+        2,
+        4,
+        4,
+        2,
+        3,
+        3,
+        2,
+        4,
+        5,
+        3,
+        4,
+        3,
+        2,
+        3,
+        3,
+        3,
+        2,
+        2,
+        3,
+        3,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3036": {
+      "term1": [
+        4,
+        5,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        2,
+        5,
+        5,
+        3,
+        4,
+        2,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        4,
+        2,
+        4,
+        5,
+        5,
+        5,
+        3,
+        3,
+        2,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3281": {
+      "term1": [
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        3,
+        3,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3416": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3459": {
+      "term1": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        2,
+        3,
+        2,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        2,
+        3,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3439": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        3,
+        3,
+        4,
+        3,
+        0,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        3,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3436": {
+      "term1": [
+        3,
+        2,
+        1,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        2,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        4,
+        3,
+        5,
+        3,
+        5,
+        5,
+        2,
+        2,
+        2,
+        5,
+        4,
+        4,
+        2,
+        4,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3440": {
+      "term1": [
+        4,
+        4,
+        3,
+        3,
+        2,
+        4,
+        3,
+        4,
+        5,
+        4,
+        2,
+        5,
+        5,
+        5,
+        2,
+        4,
+        3,
+        4,
+        2,
+        3,
+        2,
+        4,
+        4,
+        3,
+        1,
+        4,
+        4,
+        3,
+        4,
+        4,
+        5,
+        4,
+        3,
+        3,
+        3,
+        1,
+        5,
+        3,
+        4,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3470": {
+      "term1": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        5,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        2,
+        4,
+        3,
+        5,
+        5,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3471": {
+      "term1": [
+        2,
+        5,
+        4,
+        2,
+        3,
+        2,
+        3,
+        4,
+        4,
+        5,
+        4,
+        2,
+        5,
+        4,
+        1,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        2,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        5,
+        4,
+        4,
+        4,
+        3,
+        2,
+        5,
+        4,
+        5,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3473": {
+      "term1": [
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        3,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2,
+        1,
+        3,
+        1,
+        2,
+        2,
+        3,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3496": {
+      "term1": [
+        2,
+        4,
+        3,
+        2,
+        3,
+        3,
+        4,
+        2,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        3,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        4,
+        4,
+        1,
+        4,
+        3,
+        3,
+        5,
+        4,
+        4,
+        1,
+        3,
+        3,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3552": {
+      "term1": [
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        5,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        5,
+        4,
+        2,
+        4,
+        2,
+        5,
+        5,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3554": {
+      "term1": [
+        1,
+        2,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        5,
+        3,
+        1,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        5,
+        3,
+        3,
+        3,
+        3,
+        5,
+        4,
+        5,
+        3,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3602": {
+      "term1": [
+        5,
+        4,
+        5,
+        2,
+        4,
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        3,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        2,
+        4,
+        3,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        2,
+        4,
+        4,
+        4,
+        5,
+        2,
+        3,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3644": {
+      "term1": [
+        5,
+        5,
+        5,
+        2,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        5,
+        2,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3098": {
+      "term1": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        2,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        2,
+        4,
+        3,
+        5,
+        5,
+        5,
+        5,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        4,
+        3,
+        4,
+        3,
+        3,
+        5,
+        2,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3059": {
+      "term1": [
+        1,
+        4,
+        4,
+        5,
+        1,
+        2,
+        2,
+        5,
+        3,
+        3,
+        5,
+        2,
+        2,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        2,
+        4,
+        1,
+        4,
+        3,
+        5,
+        2,
+        3,
+        4,
+        3,
+        3,
+        5,
+        5,
+        4,
+        2,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3044": {
+      "term1": [
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        3,
+        5,
+        5,
+        3,
+        4,
+        4,
+        5,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        3,
+        5,
+        3,
+        3,
+        5,
+        3,
+        3,
+        3,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3349": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3024": {
+      "term1": [
+        5,
+        4,
+        3,
+        2,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        3,
+        2,
+        5,
+        5,
+        4,
+        0,
+        4,
+        4,
+        3,
+        3,
+        5,
+        2,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3026": {
+      "term1": [
+        4,
+        2,
+        5,
+        3,
+        1,
+        3,
+        5,
+        2,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        3,
+        5,
+        2,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3041": {
+      "term1": [
+        3,
+        2,
+        5,
+        4,
+        5,
+        2,
+        2,
+        3,
+        4,
+        3,
+        3,
+        4,
+        2,
+        5,
+        4,
+        5,
+        5,
+        5,
+        2,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        4,
+        4,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3058": {
+      "term1": [
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        5,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        4,
+        5,
+        2,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3144": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3169": {
+      "term1": [
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3187": {
+      "term1": [
+        2,
+        3,
+        3,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        2,
+        4,
+        5,
+        5,
+        2,
+        3,
+        4,
+        4,
+        3,
+        5,
+        4,
+        1,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        2,
+        3,
+        3,
+        4,
+        3,
+        5,
+        4,
+        2,
+        4,
+        3,
+        5,
+        2
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3163": {
+      "term1": [
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        1,
+        5,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        3,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        3,
+        3
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3072": {
+      "term1": [
+        5,
+        5,
+        1,
+        5,
+        3,
+        3,
+        4,
+        3,
+        4,
+        5,
+        2,
+        4,
+        4,
+        1,
+        4,
+        3,
+        5,
+        5,
+        5,
+        4,
+        1,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        3,
+        4,
+        5,
+        4,
+        1,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3369": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3302": {
+      "term1": [
+        5,
+        2,
+        1,
+        2,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        2,
+        1,
+        4,
+        5,
+        4,
+        3,
+        3,
+        4,
+        4,
+        1,
+        5,
+        3,
+        4,
+        4,
+        2,
+        3,
+        0,
+        4,
+        3,
+        3,
+        5,
+        4,
+        3,
+        3,
+        3,
+        4,
+        3,
+        4,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3456": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3467": {
+      "term1": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        3,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        3,
+        5,
+        4,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3523": {
+      "term1": [
+        4,
+        4,
+        3,
+        3,
+        4,
+        3,
+        4,
+        4,
+        2,
+        4,
+        2,
+        4,
+        4,
+        1,
+        3,
+        5,
+        4,
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
+        2,
+        2,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3479": {
+      "term1": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        2,
+        5,
+        5,
+        4,
+        3,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        4,
+        2,
+        5,
+        3,
+        3,
+        2,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3482": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3488": {
+      "term1": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        5,
+        4,
+        5,
+        3,
+        4,
+        5,
+        4,
+        5,
+        5,
+        3,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        4,
+        5,
+        2,
+        4,
+        4,
+        4,
+        3,
+        5,
+        5,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3495": {
+      "term1": [
+        3,
+        2,
+        1,
+        4,
+        4,
+        5,
+        5,
+        5,
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        1,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        3,
+        3,
+        5,
+        3,
+        5,
+        3,
+        4,
+        2,
+        3,
+        3,
+        4,
+        3,
+        5,
+        3,
+        4,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3497": {
+      "term1": [
+        2,
+        4,
+        4,
+        4,
+        2,
+        5,
+        3,
+        5,
+        5,
+        3,
+        5,
+        3,
+        4,
+        4,
+        2,
+        3,
+        4,
+        2,
+        2,
+        4,
+        4,
+        4,
+        5,
+        2,
+        2,
+        5,
+        3,
+        3,
+        4,
+        2,
+        5,
+        5,
+        3,
+        4,
+        0,
+        4,
+        4,
+        4,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3544": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        5,
+        3,
+        5,
+        4,
+        5,
+        5,
+        3,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3568": {
+      "term1": [
+        4,
+        3,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        5,
+        4,
+        3,
+        5,
+        5,
+        3,
+        5,
+        4,
+        3,
+        3,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        2,
+        4,
+        5,
+        5
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3617": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        1,
+        4,
+        5,
+        4,
+        2,
+        4,
+        5,
+        2,
+        3,
+        3,
+        4,
+        5,
+        4,
+        3,
+        4,
+        5,
+        5,
+        3,
+        2,
+        5,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3639": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        3,
+        3,
+        5,
+        1,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        5,
+        1,
+        4,
+        5,
+        4,
+        3,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "student-3696": {
+      "term1": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        5,
+        4,
+        5,
+        2,
+        4,
+        5,
+        3,
+        4,
+        4,
+        5,
+        3,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4
+      ],
+      "term2": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "settings": {
+    "resultMode": "term",
+    "reopenDate": "2026-12-24",
+    "showMarks": true
+  }
+}

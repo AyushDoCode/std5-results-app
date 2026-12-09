@@ -1,0 +1,176 @@
+@font-face { font-family: 'Gujarati UI'; src: url('/fonts/notosansgujarati.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Gujarati Report'; src: url('/fonts/notoserifgujarati.ttf') format('truetype'); font-weight: 100 900; font-display: swap; }
+:root { --ink: #1c2b43; --ink-soft: #56667e; --green: #174c91; --green-dark: #143b70; --paper: #f3f6fb; --grid: #d8e0eb; --input: #fff4bd; }
+body { font-family: 'Gujarati UI', 'Nirmala UI', sans-serif; background: #f2f5fa; color: #1c2b43; font-size: 14px; }
+html, body { min-width: 320px; }
+button, input, select { font: inherit; }
+button, a, input, select { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible { outline: 3px solid #2782f2; outline-offset: 3px; }
+.workbook-header { min-height: 84px; padding: 15px 30px; background: #15365d; color: white; gap: 14px; border-bottom: 0; box-shadow: none; }
+.brand-mark { width: 46px; height: 46px; background: #fff; color: #15365d; border-radius: 9px; box-shadow: none; font-size: 28px; }
+.brand-title { font-size: 20px; font-weight: 700; letter-spacing: 0; }
+.brand-school { color: #d2deed; font-size: 12px; max-width: 620px; }
+.brand-school span { color: #d2deed; border-color: #66809e; }
+.save-indicator { font-size: 12px; color: #ddf5e9; }
+.save-dot { background: #7ad7a3; }
+.save-error { color: #ffe0b6; }
+.header-actions .quiet-button { color: white; border: 1px solid #66809e; min-height: 39px; font-size: 12px; border-radius: 6px; padding: 8px 12px; background: transparent; }
+.header-actions .print-button { color: #173960; background: #fff; border: 1px solid #fff; min-height: 39px; font-size: 12px; border-radius: 6px; padding: 8px 14px; }
+.sheet-tabs { padding: 0 25px; border-bottom: 1px solid #d9e1ed; background: #fff; }
+.sheet-tab { min-height: 50px; padding: 10px 14px; font-size: 13px; gap: 3px; border: 0; border-bottom: 3px solid transparent; }
+.sheet-tab small { font-size: 9px; color: #7c8da3; }
+.sheet-tab.active { color: #174c91; background: #edf4ff; border-bottom-color: #2460a8; }
+.sheet-ribbon { padding: 12px 30px; background: #f9fbfe; border-bottom: 1px solid #d9e1ed; min-height: 58px; }
+.back-home { display: inline-flex; align-items: center; gap: 8px; min-height: 36px; padding: 6px 13px; border-radius: 6px; border: 1px solid #b7c9e1; background: #fff; font-size: 13px; color: #174c91; font-weight: 650; text-decoration: none; }
+.back-home:hover { background: #e9f2ff; }
+.ribbon-active { font-size: 13px; font-weight: 600; }
+.ribbon-secondary { color: #738096; }
+.workspace { padding: 28px 30px 50px; }
+.page { max-width: 1600px; margin: auto; }
+.page-heading { margin-bottom: 22px; gap: 20px; align-items: center; }
+.page-heading h1 { color: #173960; font-size: 27px; line-height: 1.4; letter-spacing: 0; margin-bottom: 6px; font-weight: 700; }
+.page-heading p { color: #64758d; font-size: 13px; line-height: 1.65; }
+.sheet-kicker { display: none; }
+.primary-button { background: #174c91; color: #fff; border: 1px solid #174c91; border-radius: 6px; padding: 10px 16px; min-height: 42px; font-size: 13px; cursor: pointer; }
+.primary-button:hover { background: #10396e; }
+.secondary-button { background: #fff; color: #294260; border: 1px solid #bbc9d9; border-radius: 6px; min-height: 42px; padding: 9px 16px; cursor: pointer; }
+.heading-actions select, .grid-toolbar select, .report-controls select, .report-controls input[type=date] { padding: 9px 11px; border: 1px solid #bfccdc; border-radius: 5px; background: #fff; min-height: 41px; color: #253b56; }
+.sheet-panel { background: #fff; border: 1px solid #d3deeb; border-radius: 8px; box-shadow: 0 2px 8px #132f5010; }
+.school-form { padding: 12px 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 20px; }
+.form-field { padding: 16px 8px; border-bottom: 1px solid #e5eaf1; gap: 8px; }
+.form-field.field-wide { grid-column: 1 / -1; }
+.form-field > span { font-size: 13px; color: #314a66; font-weight: 600; }
+.form-field .cell-input { min-height: 44px; height: 44px; font-size: 16px; padding: 10px 12px; background: #fff5c5; border: 1px solid #e4ce79; border-radius: 4px; }
+.storage-note { margin-top: 20px; padding: 18px 22px; background: #eaf2fd; border: 1px solid #c7d9ef; border-radius: 7px; color: #294768; }
+.storage-note strong { font-size: 14px; }
+.storage-note p { margin: 6px 0 0; line-height: 1.8; font-size: 13px; }
+.storage-note code { font-family: Consolas, monospace; background: #fff; padding: 2px 6px; border-radius: 3px; }
+.year-chip { border: 1px solid #ccdae9; background: #fff; border-radius: 7px; padding: 9px 18px; display: flex; flex-direction: column; gap: 2px; min-width: 150px; }
+.year-chip span { font-size: 11px; color: #697b91; }.year-chip strong { font-size: 18px; }
+.index-paper { background: #fff; border: 1px solid #d1dbe8; border-radius: 10px; padding: 30px 24px; box-shadow: 0 6px 18px #1739600b; }
+.excel-index-board { position: relative; width: 100%; max-width: 1400px; margin: 0 auto; container-type: inline-size; }
+.excel-index-button { position: absolute; border: 2px solid; border-radius: 8px; padding: 5px 8px; display: flex; align-items: center; justify-content: center; text-align: center; line-height: 1.4; box-shadow: inset 0 2px 2px #ffffffb3, inset 0 -3px 2px #00000035, 1px 3px 3px #00000045; cursor: pointer; font-family: 'Arial Unicode MS', 'Gujarati Report', serif; text-decoration: none; transition: filter .15s, box-shadow .15s; }
+.excel-index-button:hover { filter: brightness(1.08); box-shadow: inset 0 1px 3px #ffffffbf, 0 4px 7px #15365d55; }
+.home-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; padding: 20px 5px; color: #536981; font-size: 12px; }
+.home-bottom span { display: flex; align-items: center; gap: 7px; }
+.extra-navigation { display: flex; gap: 12px; flex-wrap: wrap; padding-top: 12px; border-top: 1px solid #dce4ef; }
+.extra-navigation button { padding: 10px 16px; border: 1px solid #c4d1e1; background: white; color: #1b4d86; border-radius: 5px; cursor: pointer; }
+.grid-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 12px; color: #546780; font-size: 13px; }
+.grid-toolbar label { display: flex; align-items: center; gap: 8px; }.grid-toolbar select { min-height: 34px; padding: 6px 8px; }
+.segmented { display: flex; gap: 0; }.segmented button { background: #fff; border: 1px solid #adc1d9; padding: 9px 15px; color: #24466e; cursor: pointer; }.segmented button.selected { color: white; background: #1d589e; }
+.workbook-grid-viewport { max-height: 72vh; overflow: auto; background: #fff; border: 1px solid #b9c8db; border-radius: 4px; box-shadow: 0 3px 10px #15365d10; overscroll-behavior: contain; }
+.excel-sticky-header { position: sticky; top: 0; z-index: 5; background: #fff; }
+.excel-canvas { position: relative; background: #fff; color: #000; flex-shrink: 0; }
+.excel-cell { box-sizing: border-box; position: absolute; display: flex; overflow: hidden; padding: 1px 3px; line-height: 1.14; }
+.excel-cell > span { display: block; }.excel-rotated { justify-content: center !important; align-items: center !important; }
+.excel-rotated > span { max-width: none !important; }
+.excel-cell .excel-edit { width: 100%; height: 100%; min-height: 0; border: 0; background: #fff4a6; color: #10264a; padding: 0; text-align: center; font-size: inherit; font-family: inherit; }
+.excel-edit:focus { background: #fffbdc; box-shadow: inset 0 0 0 2px #1b65b3; }
+.excel-shape { position: absolute; box-sizing: border-box; border: 1px solid; text-align: center; font-family: 'Gujarati Report', serif; display: flex; align-items: center; justify-content: center; white-space: pre-wrap; line-height: 1.4; }
+.excel-ellipse { border-radius: 50%; }
+.excel-borders { position: absolute; inset: 0; overflow: visible; pointer-events: none; z-index: 2; }
+.excel-picture { position: absolute; object-fit: contain; display: block; }
+.report-controls { padding: 16px 18px; display: flex; gap: 14px 20px; flex-wrap: wrap; align-items: flex-end; margin-bottom: 24px; }
+.report-controls > label { display: flex; flex-direction: column; gap: 6px; font-size: 12px; color: #435974; }
+.report-controls select { max-width: 340px; font-size: 14px; }.report-controls .check-label { flex-direction: row; align-items: center; min-height: 42px; font-size: 13px; }
+.report-controls input[type=checkbox] { width: 17px; height: 17px; accent-color: #174c91; }
+.paper-view-label { font-size: 12px; color: #60748e; margin: 0 0 12px; }
+.page-preview-wrap { width: 100%; overflow: hidden; }
+.page-preview-sizer { position: relative; margin: 0 auto 0; }
+.page-preview-scale { position: absolute; top: 0; left: 0; }
+.print-page { position: relative; box-sizing: border-box; background: white; overflow: hidden; box-shadow: 0 1px 8px #172e4b25; color: #000; }
+.print-page-content { position: absolute; transform-origin: top left; }
+.paper-footer { position: absolute; left: 32px; right: 32px; bottom: 10px; display: flex; justify-content: space-between; color: #606060; font-family: 'Gujarati UI', sans-serif; font-size: 9px; }
+.print-preview-open { overflow: hidden; }
+.print-preview { position: fixed; inset: 0; z-index: 2000; overflow-y: auto; background: #dfe5ee; }
+.preview-toolbar { display: flex; align-items: center; gap: 14px; padding: 14px 24px; background: #fff; border-bottom: 1px solid #c3d1e0; position: sticky; top: 0; z-index: 10; box-shadow: 0 2px 8px #122a4320; }
+.preview-toolbar > div { margin-right: auto; display: flex; flex-direction: column; gap: 3px; }.preview-toolbar strong { font-size: 19px; }.preview-toolbar span { font-size: 12px; color: #60748d; }
+.preview-pages { max-width: 1165px; margin: 0 auto; padding: 24px 20px 50px; }
+.preview-sheet { margin-bottom: 28px; }.preview-page-label { font-size: 12px; color: #435973; padding: 0 0 9px; }
+.notice { font-size: 14px; line-height: 1.7; border-radius: 6px; }
+.table-tools { margin-bottom: 12px; }.search-box { padding: 7px 11px; border-radius: 5px; background: white; }.search-box input { font-size: 14px; }
+.data-grid { font-size: 13px; }.data-grid th { font-size: 12px; background: #e8eff8; color: #223f61; padding: 10px 6px; }.data-grid td { height: 40px; }.data-grid .cell-input { height: 39px; font-size: 14px; }.student-name-cell { font-size: 14px; }
+.grid-wrap { border-radius: 5px; }.status-bar { font-size: 11px; padding: 10px 30px; background: #e8eef6; border-color: #ccd7e5; color: #536983; }
+@media (max-width: 1000px) { .workbook-header { flex-wrap: wrap; padding: 15px 18px; }.save-indicator { margin-left: auto; }.brand-school { max-width: 55vw; }.header-actions { margin-left: auto; }.workspace { padding: 22px 18px 40px; }.sheet-ribbon { padding: 10px 18px; }.index-paper { padding: 22px 15px; }.brand-title { font-size: 18px; } }
+@media (max-width: 650px) {
+  .workbook-header { gap: 9px; }.brand-mark { width: 38px; height: 38px; font-size: 23px; }.brand-copy { flex: 1; }.brand-title { font-size: 16px; }.brand-school { max-width: 75vw; font-size: 10px; }.brand-school span { display: none; }
+  .save-indicator { font-size: 10px; margin: 0; }.header-actions { gap: 5px; }.header-actions .quiet-button, .header-actions .print-button { min-height: 34px; padding: 6px 9px; font-size: 10px; }
+  .sheet-tabs { padding-inline: 8px; }.sheet-tab { min-height: 42px; font-size: 12px; padding: 8px 12px; }.sheet-tab small { display: none; }
+  .sheet-ribbon { flex-wrap: wrap; gap: 9px; }.ribbon-hint, .ribbon-secondary, .ribbon-divider { display: none; }.back-home { font-size: 12px; }
+  .workspace { padding: 20px 12px 36px; }.page-heading { align-items: flex-start; flex-direction: column; gap: 14px; margin-bottom: 18px; }.page-heading h1 { font-size: 23px; }.page-heading p { font-size: 12px; }
+  .home-heading { flex-direction: row; align-items: flex-start; gap: 8px; }.home-heading h1 { font-size: 21px; }.year-chip { min-width: 97px; padding: 7px 10px; }.year-chip strong { font-size: 14px; }.year-chip span { font-size: 9px; }
+  .index-paper { padding: 17px 12px; }.excel-index-board { aspect-ratio: auto !important; display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .excel-index-button { position: static; width: 100% !important; height: auto !important; min-height: 57px; font-size: 16px !important; padding: 10px; line-height: 1.5; }
+  .home-bottom { flex-direction: column; gap: 10px; }.extra-navigation { gap: 8px; }.extra-navigation button { font-size: 12px; padding: 8px 10px; }
+  .school-form { padding: 6px 10px; grid-template-columns: 1fr; }.form-field { padding: 14px 5px; }.form-field .cell-input { font-size: 15px; }.storage-note { padding: 15px; }
+  .report-controls { padding: 14px; flex-direction: column; align-items: stretch; }.report-controls select { width: 100%; max-width: none; }.report-controls .check-label { min-height: 30px; }
+  .grid-toolbar { flex-wrap: wrap; font-size: 12px; }.grid-toolbar label { margin-left: auto; }.segmented button { font-size: 11px; padding: 7px 8px; }
+  .preview-toolbar { padding: 12px; flex-wrap: wrap; gap: 9px; }.preview-toolbar > div { width: 100%; }.preview-toolbar strong { font-size: 17px; }.preview-toolbar .primary-button, .preview-toolbar .secondary-button { font-size: 12px; min-height: 38px; }
+  .preview-pages { padding: 18px 8px 30px; }.preview-page-label { font-size: 10px; }.status-bar { padding: 10px 12px; font-size: 9px; flex-wrap: wrap; }
+}
+/* Focused marks entry: readable cells and frozen student identity. */
+.entry-controls { display: flex; gap: 16px; align-items: end; flex-wrap: wrap; margin-bottom: 20px; }
+.entry-controls label, .entry-student-picker { display: flex; flex-direction: column; gap: 7px; font-size: 13px; color: #314a66; }
+.entry-controls select, .entry-controls input, .entry-student-picker select { min-height: 44px; padding: 8px 12px; border: 1px solid #bfccdc; border-radius: 5px; background: #fff; color: #253b56; max-width: 100%; }
+.entry-search { flex: 1; min-width: 200px; max-width: 360px; }.entry-hint { color: #60748d; padding-bottom: 12px; font-size: 12px; }
+.entry-scroll { overflow: auto; max-height: 68vh; border: 1px solid #c4d1e0; border-radius: 6px; background: #fff; position: relative; }
+.entry-table { border-collapse: separate; border-spacing: 0; table-layout: fixed; width: 100%; min-width: 800px; }
+.entry-table th, .entry-table td { border-right: 1px solid #d3deeb; border-bottom: 1px solid #d3deeb; padding: 10px; background: #fff; text-align: center; }
+.entry-table thead th { position: sticky; top: 0; z-index: 3; background: #e8eff8; font-size: 14px; color: #223f61; }
+.entry-table small, .student-mark-fields small { display: block; font-size: 11px; color: #60748d; font-weight: 400; }
+.entry-table .entry-roll { position: sticky; left: 0; z-index: 2; width: 56px; min-width: 56px; }
+.entry-table .entry-name { position: sticky; left: 56px; z-index: 2; width: 240px; min-width: 240px; text-align: left; font-size: 14px; font-weight: 500; box-shadow: 2px 0 0 #b8c9dd; }
+.entry-table thead .entry-roll, .entry-table thead .entry-name { z-index: 4; background: #e8eff8; }
+.entry-table tbody tr:focus-within th, .entry-table tbody tr:focus-within td { background: #f1f7ff; }
+.entry-table .cell-input { width: 100%; min-width: 58px; height: 42px; font-size: 16px; text-align: center; }
+.entry-ratings { min-width: 1350px; }.entry-ratings thead th { font-size: 12px; line-height: 1.65; }
+.entry-mobile { display: none; }
+@media (max-width: 650px) {
+ .entry-desktop { display: none; }.entry-mobile { display: block; }
+ .entry-controls { gap: 12px; }.entry-controls label { width: 100%; min-width: 0; max-width: none; }.entry-hint { padding: 0; }
+ .entry-controls select, .entry-controls input, .entry-student-picker select { width: 100%; min-width: 0; }
+ .student-entry-card { border: 1px solid #c4d1e0; border-radius: 8px; background: #fff; padding: 16px; }
+ .entry-student-heading { display: flex; gap: 12px; align-items: center; padding: 18px 0; color: #173960; line-height: 1.8; }
+ .entry-student-heading > span { flex-shrink: 0; display: grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; background: #e8eff8; }
+ .student-mark-fields > label { display: grid; grid-template-columns: minmax(0, 1fr) 82px; gap: 12px; align-items: center; padding: 12px 0; border-top: 1px solid #e5eaf1; }
+ .student-mark-fields .cell-input { width: 82px; min-width: 0; height: 46px; font-size: 18px; text-align: center; }
+ .student-stepper { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-top: 16px; font-size: 12px; }
+ .student-stepper button { min-height: 44px; padding: 8px 12px; border: 1px solid #bdcddd; border-radius: 5px; background: #eef4fb; color: #174c91; cursor: pointer; }.student-stepper button:disabled { opacity: .4; cursor: default; }
+}
+/* Sheet navigation stays at the bottom, like workbook tabs. Reserve its space. */
+.brand-title { line-height: 1.65; }
+.brand-school { line-height: 1.8; margin-top: 3px; }
+@media (max-width: 650px) {
+  .workbook-header { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; align-items: start; padding: 16px 14px; }
+  .brand-mark { margin-top: 4px; }
+  .brand-copy { min-width: 0; }
+  .brand-title { font-size: 16px; line-height: 1.8; }
+  .brand-school { max-width: none; overflow: visible; white-space: normal; overflow-wrap: anywhere; font-size: 12px; line-height: 1.9; margin-top: 6px; }
+  .brand-school span { display: block; margin: 3px 0 0; }
+  .save-indicator { grid-column: 1 / -1; font-size: 11px; margin: 0; }
+  .header-actions { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr); margin: 0; gap: 8px; min-width: 0; }
+  .header-actions .quiet-button, .header-actions .print-button { font-size: 12px; min-height: 40px; padding: 7px 8px; }
+}
+.app-shell { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+.sheet-tabs { position: fixed; bottom: 0; inset-inline: 0; z-index: 50; min-height: 64px; padding-bottom: env(safe-area-inset-bottom, 0px); border-top: 1px solid #bdcbdc; border-bottom: 0; box-shadow: 0 -3px 12px #15365d12; }
+@media (max-width: 650px) { .sheet-tabs { min-height: 54px; }.app-shell { padding-bottom: calc(62px + env(safe-area-inset-bottom, 0px)); } }
+@media print {
+  .app-shell { padding-bottom: 0; }
+  @page { size: A4 landscape; margin: 0; }
+  @page portrait { size: A4 portrait; margin: 0; }
+  @page landscape { size: A4 landscape; margin: 0; }
+  html, body { margin: 0 !important; padding: 0 !important; background: white !important; }
+  body.print-preview-open #root { display: none !important; }
+  .print-preview { position: static !important; overflow: visible !important; background: white !important; }
+  .preview-pages, .preview-sheet, .page-preview-wrap { margin: 0 !important; padding: 0 !important; max-width: none !important; width: auto !important; overflow: visible !important; }
+  .preview-sheet { break-after: page; }.preview-sheet:last-child { break-after: auto; }
+  .page-preview-sizer { width: auto !important; height: auto !important; margin: 0 !important; position: static !important; }
+  .page-preview-scale { position: static !important; transform: none !important; }
+  .print-page { margin: 0 !important; box-shadow: none !important; break-inside: avoid; }
+  .print-page-portrait { page: portrait; width: 210mm !important; height: 296.8mm !important; }
+  .print-page-landscape { page: landscape; width: 297mm !important; height: 209.8mm !important; }
+  .excel-canvas, .excel-cell, .excel-shape, .excel-index-button { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  .no-print, .preview-toolbar, .preview-page-label, .report-controls, .paper-view-label, .storage-note, .extra-navigation, .home-bottom { display: none !important; }
+  body:not(.print-preview-open) .workspace { padding: 10mm !important; }
+  .index-paper { box-shadow: none !important; border: 0 !important; }
+}
